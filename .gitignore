@@ -221,3 +221,33 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# ===== Projet : prévision de la demande =====
+
+# Données et lac de données (trop lourds pour Git)
+data/
+*.csv
+*.parquet
+!tests/data/*.csv
+
+# Modèles et sorties Spark / Hudi
+models/
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+.hoodie/
+
+# Airflow
+airflow/logs/
+airflow/airflow.db
+airflow/standalone_admin_password.txt
+
+# Docker : volumes locaux
+volumes/
+
+# Éditeurs et système
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
